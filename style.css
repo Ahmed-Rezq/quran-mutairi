@@ -46,7 +46,7 @@ a:hover{text-decoration:underline}
 .search{position:relative;flex:1 1 auto;max-width:420px;margin-inline-start:auto}
 .search__icon{position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted);pointer-events:none}
 .search__input{
-  width:100%;padding:.62rem 1rem .62rem 2.6rem;border-radius:999px;
+  width:100%;padding-block:.62rem;padding-inline-start:2.7rem;padding-inline-end:1rem;border-radius:999px;
   border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--ink);
   font-family:inherit;font-size:.92rem;transition:border-color .2s, background .2s;
 }

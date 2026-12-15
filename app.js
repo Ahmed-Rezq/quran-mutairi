@@ -155,7 +155,7 @@
     next.disabled = n >= 114;
     frame.innerHTML = '<div class="loading">جارٍ تحميل التلاوة…</div>' +
       '<iframe src="https://www.youtube-nocookie.com/embed/' + s.vid + '?autoplay=1&rel=0&modestbranding=1&playsinline=1&hl=ar" ' +
-      'title="سورة ' + s.name + ' بصوت سلمان المطيري" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+      'title="سورة ' + s.name + ' بصوت سليمان المطيري" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
     modal.hidden = false;
     document.body.style.overflow = 'hidden';
     document.title = 'سورة ' + s.name + ' · القرآن الكريم';
@@ -171,7 +171,7 @@
     frame.innerHTML = '';
     document.body.style.overflow = '';
     current = null;
-    document.title = 'القرآن الكريم · بصوت القارئ سلمان المطيري';
+    document.title = 'القرآن الكريم · بصوت القارئ سليمان المطيري';
     if (!fromPop && location.hash.indexOf('#surah-') === 0) history.pushState({}, '', location.pathname + location.search);
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
